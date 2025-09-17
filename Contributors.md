@@ -1,4 +1,5 @@
 # Contributors
+- [Babisha04](https://github.com/babisha04)
 - [Marjan Ahmed](https://github.com/marjan-ahmed)
 - Hello i'm [Ronice Yemeli](https:www.github.com/roniceyemeli) from Cameroon
 -Frank was here
@@ -595,8 +596,8 @@ Hello! I am mn121mn121. First time trying.. ^_^
 - Hi reader, hope you are doing well!! This is [Diwanshu](https://github.com/Diwanshu06) from 11th November, 2024
 - Hello! This is [Adarsh Tripathi] (https://github.com/iaadarsh23) here. This is my     first open source contribution
 [Himanshu Chauhan](https://github.com/HimanshuChauhan7878)
--Hello , Iam [Annet Namazzi](https://github.com/Amzzet) here, Glad to contribute to opensource 
 -hello,hhh-zhq
+-Hello , Iam [Annet Namazzi](https://github.com/Amzzet) here, Glad to contribute to opensource 
 - Hello , I'm [Shashi Kumar Kasturi](https://github.com/kshashikumar). Very happy to be a part of this contribution initiative.
 - Hi, [Nitesh Jadhav](https://github.com/NitZZ057) here. Please feel free to connect.
 - Aomine here.

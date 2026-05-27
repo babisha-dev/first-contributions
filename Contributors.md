@@ -1,5 +1,4 @@
 # Contributors
-- [Babisha04](https://github.com/babisha04)
 
 - [Omveer](https://github.com/narukaz/)
 - [GENJI J](https://github.com/anya-minamoto)
@@ -187,6 +186,7 @@ sdumini
 - [Vedhashree Sampath] (https://github.com/vedhashrees)
 - [Mohith Butta] (https:/github.com/loicmohithnovoct)
 - [Saloni Zade](https://github.com/Saloni0111-cpu)
+- [Babisha04](https://github.com/babisha04)
 - [Chetan Atram](https://github.com/RabbitBoii)
 - [Mauricio Pereira] (https://github.com/gitreece) 
 - [Ewan Black](https://github.com/ebl138)
